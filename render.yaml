@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: algeria-sourcing
+    runtime: python
+    plan: free
+    region: frankfurt
+    branch: main
+    buildCommand: python -m py_compile algeria_sourcing.py
+    startCommand: python algeria_sourcing.py --host 0.0.0.0
